@@ -53,7 +53,7 @@ Jedan popust → više artikala
 
 ## 🖼 Screenshot
 
-![Aplikacija](Aplikacija.png)
+![Aplikacija](screenshots/Aplikacija.png)
 
 ---
 
